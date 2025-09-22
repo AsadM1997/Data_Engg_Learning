@@ -1,0 +1,57 @@
+✅ Best YouTube Channels for Learning Data Engineering
+🔹 1. Data Engineer One
+🎯 Focus: Real-world data pipelines, Airflow, Spark, Kafka
+🗣️ Clear explanations, beginner-friendly
+📺 Data Engineer One on YouTube
+✅ Recommended for: Learning the whole journey from basics to deployment
+
+🔹 2. Seattle Data Guy
+🎯 Focus: Industry practices, modern data stacks, SQL, architecture
+📺 Seattle Data Guy
+✅ Great for: Understanding how data engineering is done at companies like Google, Amazon
+
+🔹 3. Data With Danny
+🎯 Focus: SQL mastery, project-based learning, career prep
+📺 Data With Danny
+✅ Best for: Mastering SQL and solving real business problems
+
+🔹 4. Andreas Kretz (Learn Data Engineering)
+🎯 Focus: ETL pipelines, tools like Apache Airflow, Docker, databases
+📺 Learn Data Engineering
+✅ He also runs Data Engineering Academy
+✅ Best for: Learning step-by-step project building
+
+🔹 5. Alex The Analyst
+🎯 Focus: SQL, Python, Excel, career advice
+📺 Alex The Analyst
+✅ Good if you are starting from beginner and want to move into data fields
+
+🔹 6. CodeBasics
+🎯 Focus: Data Science, Data Engineering, project-based learning (in Hindi & English)
+📺 Codebasics
+✅ Best for Indian learners — he explains in simple terms
+✅ Has a full Data Engineering Roadmap
+
+✅ What to Learn in Order (Suggested Roadmap)
+Python (core) – You’re already working on this 👏
+
+SQL – Learn to query and manage databases
+
+Data Pipelines (ETL) – Using tools like Pandas, Apache Airflow
+
+Cloud Basics – AWS/GCP/Azure (start small)
+
+Data Warehousing – BigQuery, Snowflake, Redshift
+
+Tools – Docker, Git, Apache Kafka (optional but powerful)
+
+Would you like a YouTube playlist or PDF roadmap to follow daily?
+
+Or want help picking the best beginner project for Data Engineering?
+
+Let me know — I’ll build it for you.
+
+drhasil pharmer
+
+
+To find out more: https://docs.kedro.org/en/stable/starters/new_project_tools.html
